@@ -1,0 +1,48 @@
+# Dependências
+node_modules/
+/dist
+/build
+/out
+
+# Ambiente e Segredos
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+
+# Logs e Diagnósticos
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Configurações de Editores e IDEs
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# Arquivos de Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ferramentas de IA e Agentes Temporários
+.gemini/
+.antigravity-ide/
+.system_generated/
+walkthrough.md
+task.md
+implementation_plan.md

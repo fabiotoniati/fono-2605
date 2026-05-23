@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sfarah Odontologia | Estética e Reabilitação Oral Premium</title>
+    
+    <!-- Meta Tags de SEO -->
+    <meta name="description" content="Sfarah Odontologia: Clínica boutique nos Jardins especialista em Lentes de Contato Dental, Alinhadores Invisíveis e Harmonização Orofacial. Agende sua avaliação premium.">
+    <meta name="keywords" content="odontologia premium, lentes de contato dental, alinhadores invisiveis, implante dentario jardins, harmonizacao orofacial sao paulo, sfarah odontologia">
+    <meta name="author" content="Sfarah Odontologia">
+    
+    <!-- Open Graph (Compartilhamento em Redes Sociais) -->
+    <meta property="og:title" content="Sfarah Odontologia | Estética e Reabilitação Oral Premium">
+    <meta property="og:description" content="A arte de desenhar sorrisos que expressam sua verdadeira essência nos Jardins, São Paulo.">
+    <meta property="og:image" content="assets/hero_smile.png">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts Sophisticated Combination -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            canvas: '#FAF8F5',      // Off-White luxuoso e quente
+                            dark: '#1E2229',        // Grafite profundo sofisticado (evita preto puro)
+                            primary: '#0E382F',     // Verde Esmeralda Acetinado (saúde, solidez e requinte)
+                            primaryHover: '#174F43',// Tom de verde mais claro para o hover do CTA
+                            accent: '#B89A6C',      // Bronze Acetinado / Champanhe (luxo sutil, sem ser brega)
+                            accentLight: '#EFE7DC', // Champanhe muito suave para fundos ou bordas
+                            canvasAlt: '#F5EFE6',   // Cinza-quente para alternar seções
+                            cardBg: '#FFFFFF',      // Branco puro para cards se destacarem do canvas
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 10px 40px -15px rgba(30, 34, 41, 0.05)',
+                        'premium-hover': '0 20px 50px -10px rgba(14, 56, 47, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Estilos adicionais para tipografia editorial e ajustes finos */
+        .font-serif-italic {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="bg-brand-canvas text-brand-dark font-sans selection:bg-brand-accent/30 selection:text-brand-primary antialiased">
+
+    <!-- Cabeçalho (Header Fixa) -->
+    <header class="sticky top-0 z-50 bg-brand-canvas/90 backdrop-blur-md border-b border-brand-accent/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Logo Sfarah -->
+            <a href="#" class="flex flex-col items-start leading-none group" id="nav-logo">
+                <span class="font-serif italic text-2xl tracking-wide text-brand-primary font-medium group-hover:text-brand-accent transition-colors duration-300">Sfarah</span>
+                <span class="font-sans text-[9px] tracking-[0.25em] text-brand-accent uppercase font-semibold mt-0.5">Odontologia</span>
+            </a>
+
+            <!-- Navegação Desktop -->
+            <nav class="hidden md:flex items-center space-x-10 text-sm font-medium tracking-wide text-brand-dark/85">
+                <a href="#especialidades" class="hover:text-brand-accent transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-accent hover:after:w-full after:transition-all after:duration-300">Especialidades</a>
+                <a href="#diferenciais" class="hover:text-brand-accent transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-accent hover:after:w-full after:transition-all after:duration-300">Sobre & Tecnologia</a>
+                <a href="#depoimentos" class="hover:text-brand-accent transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-accent hover:after:w-full after:transition-all after:duration-300">Depoimentos</a>
+                <a href="#contato" class="hover:text-brand-accent transition-colors duration-300 relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1px] after:bg-brand-accent hover:after:w-full after:transition-all after:duration-300">Contato</a>
+            </nav>
+
+            <!-- CTA Header -->
+            <div class="hidden md:block">
+                <a href="https://wa.me/5511999995678" target="_blank" class="border border-brand-accent/60 text-brand-primary hover:text-brand-canvas bg-transparent hover:bg-brand-primary py-2.5 px-6 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300 hover:border-brand-primary inline-block">
+                    Agendar Avaliação
+                </a>
+            </div>
+
+            <!-- Botão Menu Mobile -->
+            <button id="menu-btn" class="md:hidden flex flex-col justify-between w-6 h-4 text-brand-dark focus:outline-none" aria-label="Abrir Menu">
+                <span class="w-full h-[1.5px] bg-brand-dark rounded-full transition-transform duration-300" id="bar1"></span>
+                <span class="w-full h-[1.5px] bg-brand-dark rounded-full transition-opacity duration-300" id="bar2"></span>
+                <span class="w-full h-[1.5px] bg-brand-dark rounded-full transition-transform duration-300" id="bar3"></span>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-brand-canvas border-b border-brand-accent/10 px-6 py-8 flex flex-col space-y-6 shadow-xl transition-all duration-300">
+            <a href="#especialidades" class="text-lg font-medium text-brand-dark hover:text-brand-accent transition-colors duration-200">Especialidades</a>
+            <a href="#diferenciais" class="text-lg font-medium text-brand-dark hover:text-brand-accent transition-colors duration-200">Sobre & Tecnologia</a>
+            <a href="#depoimentos" class="text-lg font-medium text-brand-dark hover:text-brand-accent transition-colors duration-200">Depoimentos</a>
+            <a href="#contato" class="text-lg font-medium text-brand-dark hover:text-brand-accent transition-colors duration-200">Contato</a>
+            <a href="https://wa.me/5511999995678" target="_blank" class="w-full text-center bg-brand-primary text-brand-canvas py-3.5 px-6 rounded-full text-sm font-semibold uppercase tracking-wider hover:bg-brand-primaryHover transition-all duration-300 inline-block">
+                Agendar Avaliação
+            </a>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="relative pt-8 pb-20 md:py-32 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Informações Persuasivas (Hero Text) -->
+                <div class="lg:col-span-7 flex flex-col items-start z-10">
+                    <span class="inline-flex items-center gap-2 bg-brand-accentLight text-brand-primary font-sans text-xs uppercase tracking-[0.2em] font-semibold px-4 py-1.5 rounded-full mb-6">
+                        <span class="w-1.5 h-1.5 bg-brand-accent rounded-full animate-pulse"></span>
+                        Clínica Boutique nos Jardins
+                    </span>
+                    <h1 class="font-serif font-light text-brand-dark text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[1.1] tracking-tight">
+                        A arte de esculpir sorrisos que expressam sua <span class="font-serif-italic text-brand-accent">verdadeira essência</span>.
+                    </h1>
+                    <p class="font-sans text-brand-dark/75 text-base md:text-lg lg:text-xl leading-relaxed mt-6 max-w-2xl font-light">
+                        Na Sfarah, fundimos a precisão da odontologia digital avançada com a delicadeza de um olhar artístico. Um conceito exclusivo onde cada tratamento é planejado sob medida para elevar sua autoestima e harmonizar sua estética facial.
+                    </p>
+                    
+                    <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
+                        <a href="https://wa.me/5511999995678" target="_blank" class="text-center bg-brand-primary text-brand-canvas hover:text-brand-canvasAlt py-4 px-8 rounded-full font-medium tracking-wide hover:bg-brand-primaryHover transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-primary/20 text-sm uppercase">
+                            Agendar Avaliação Premium
+                        </a>
+                        <a href="#especialidades" class="text-center border border-brand-accent/40 text-brand-dark hover:text-brand-primary hover:border-brand-primary py-4 px-8 rounded-full font-medium tracking-wide transition-all duration-300 text-sm uppercase flex items-center justify-center gap-2">
+                            Conhecer Tratamentos
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Selos de Confiança Micro -->
+                    <div class="mt-12 pt-8 border-t border-brand-accent/20 flex flex-wrap gap-x-8 gap-y-4 text-xs tracking-wider uppercase font-semibold text-brand-dark/60">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-brand-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M10 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L10 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L2.818 6.36a.75.75 0 0 1 .416-1.28l4.21-.611L9.327.668A.75.75 0 0 1 10 .25z"/></svg>
+                            Tecnologia Digital 3D
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-brand-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M10 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L10 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L2.818 6.36a.75.75 0 0 1 .416-1.28l4.21-.611L9.327.668A.75.75 0 0 1 10 .25z"/></svg>
+                            Atendimento Boutique
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-brand-accent" fill="currentColor" viewBox="0 0 20 20"><path d="M10 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L10 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L2.818 6.36a.75.75 0 0 1 .416-1.28l4.21-.611L9.327.668A.75.75 0 0 1 10 .25z"/></svg>
+                            Reabilitação Integral
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagem do Hero com Design Editorial -->
+                <div class="lg:col-span-5 relative w-full flex justify-center lg:justify-end">
+                    <div class="relative w-full max-w-[420px] aspect-[4/5] p-3 border border-brand-accent/20 bg-brand-canvasAlt rounded-[3rem] shadow-premium">
+                        <div class="w-full h-full overflow-hidden rounded-[2.5rem]">
+                            <img src="assets/hero_smile.png" alt="Sorriso saudável e estético com acabamento natural" class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700 ease-out">
+                        </div>
+                        <!-- Cartão Flutuante de Confiança -->
+                        <div class="absolute -bottom-6 -left-6 bg-brand-cardBg border border-brand-accent/20 rounded-2xl p-4 shadow-xl flex items-center gap-4 max-w-[240px]">
+                            <div class="w-12 h-12 rounded-full bg-brand-accentLight flex items-center justify-center text-brand-primary text-xl font-serif">S</div>
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-brand-accent font-semibold">Exclusividade</p>
+                                <p class="text-xs text-brand-dark/80 font-light mt-0.5 leading-snug">Apenas um paciente agendado por turno.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Especialidades (Serviços) -->
+        <section id="especialidades" class="py-24 md:py-32 bg-brand-canvasAlt/30 border-y border-brand-accent/10">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <!-- Cabeçalho da Seção -->
+                <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+                    <span class="text-brand-accent font-sans text-xs uppercase tracking-[0.25em] font-semibold">Especialidades Selecionadas</span>
+                    <h2 class="font-serif font-light text-brand-dark text-4xl sm:text-5xl mt-3 leading-tight">
+                        Tratamentos sob medida para a sua harmonia estética e funcional
+                    </h2>
+                    <div class="w-16 h-[1.5px] bg-brand-accent mx-auto mt-6"></div>
+                </div>
+
+                <!-- Grid de Cards de Especialidades -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Card 1: Estética Dental -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 hover:shadow-premium-hover hover:border-brand-accent/40 hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between group">
+                        <div>
+                            <!-- Ícone minimalista SVG -->
+                            <div class="w-12 h-12 rounded-2xl bg-brand-canvasAlt flex items-center justify-center text-brand-primary mb-8 group-hover:bg-brand-primary group-hover:text-brand-canvas transition-colors duration-500">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-2xl text-brand-dark font-medium group-hover:text-brand-primary transition-colors duration-300">
+                                Estética Dental
+                            </h3>
+                            <p class="font-sans text-xs text-brand-accent uppercase tracking-wider font-semibold mt-1">Lentes de Contato</p>
+                            <p class="font-sans text-brand-dark/70 text-sm leading-relaxed mt-4 font-light">
+                                Lentes ultrafinas de cerâmica pura, confeccionadas com planejamento digital milimétrico para harmonizar cor, formato e proporções do sorriso com desgaste mínimo da estrutura dentária.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-brand-accent/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-brand-primary group-hover:text-brand-accent transition-colors duration-300">
+                            <span>Saiba Mais</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Ortodontia Invisível -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 hover:shadow-premium-hover hover:border-brand-accent/40 hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-brand-canvasAlt flex items-center justify-center text-brand-primary mb-8 group-hover:bg-brand-primary group-hover:text-brand-canvas transition-colors duration-500">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H18.29"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-2xl text-brand-dark font-medium group-hover:text-brand-primary transition-colors duration-300">
+                                Ortodontia Invisível
+                            </h3>
+                            <p class="font-sans text-xs text-brand-accent uppercase tracking-wider font-semibold mt-1">Alinhadores Transparentes</p>
+                            <p class="font-sans text-brand-dark/70 text-sm leading-relaxed mt-4 font-light">
+                                Tecnologia de escaneamento 3D e inteligência artificial para alinhar seus dentes com placas transparentes totalmente removíveis. Máximo conforto e discrição em sua rotina profissional.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-brand-accent/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-brand-primary group-hover:text-brand-accent transition-colors duration-300">
+                            <span>Saiba Mais</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Implantodontia Avançada -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 hover:shadow-premium-hover hover:border-brand-accent/40 hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-brand-canvasAlt flex items-center justify-center text-brand-primary mb-8 group-hover:bg-brand-primary group-hover:text-brand-canvas transition-colors duration-500">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-2xl text-brand-dark font-medium group-hover:text-brand-primary transition-colors duration-300">
+                                Implantodontia
+                            </h3>
+                            <p class="font-sans text-xs text-brand-accent uppercase tracking-wider font-semibold mt-1">Carga Rápida & Enxertos</p>
+                            <p class="font-sans text-brand-dark/70 text-sm leading-relaxed mt-4 font-light">
+                                Soluções de alta precisão cirúrgica para reposição de dentes perdidos. Planejamento guiado por computador que proporciona cirurgias minimamente invasivas, seguras e com excelente recuperação.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-brand-accent/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-brand-primary group-hover:text-brand-accent transition-colors duration-300">
+                            <span>Saiba Mais</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Harmonização Facial -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 hover:shadow-premium-hover hover:border-brand-accent/40 hover:-translate-y-2 transition-all duration-500 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-12 h-12 rounded-2xl bg-brand-canvasAlt flex items-center justify-center text-brand-primary mb-8 group-hover:bg-brand-primary group-hover:text-brand-canvas transition-colors duration-500">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-serif text-2xl text-brand-dark font-medium group-hover:text-brand-primary transition-colors duration-300">
+                                Estética Facial
+                            </h3>
+                            <p class="font-sans text-xs text-brand-accent uppercase tracking-wider font-semibold mt-1">Harmonização Orofacial</p>
+                            <p class="font-sans text-brand-dark/70 text-sm leading-relaxed mt-4 font-light">
+                                Procedimentos injetáveis e tecnologias de skin quality focados na naturalidade. Estruturação labial e facial que complementam a moldura do seu novo sorriso com absoluto equilíbrio.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-brand-accent/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-brand-primary group-hover:text-brand-accent transition-colors duration-300">
+                            <span>Saiba Mais</span>
+                            <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Diferenciais (Sobre & Tecnologia) -->
+        <section id="diferenciais" class="py-24 md:py-32">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24 items-center">
+                
+                <!-- Coluna Imagem Clínica com Visual Premium -->
+                <div class="lg:col-span-5 order-2 lg:order-1 relative flex justify-center lg:justify-start">
+                    <div class="relative w-full max-w-[420px] aspect-[4/5] p-3 border border-brand-accent/20 bg-brand-canvasAlt rounded-[3rem] shadow-premium">
+                        <div class="w-full h-full overflow-hidden rounded-[2.5rem]">
+                            <img src="assets/dental_clinic_tech.png" alt="Tecnologia de escaneamento digital 3D de última geração" class="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700 ease-out">
+                        </div>
+                        <!-- Tag flutuante de tecnologia -->
+                        <div class="absolute -top-6 -right-6 bg-brand-primary text-brand-canvas rounded-2xl px-5 py-3 shadow-xl border border-brand-primaryHover">
+                            <p class="text-[10px] uppercase tracking-widest text-brand-accent font-semibold">Sem moldagens físicas</p>
+                            <p class="text-sm font-serif mt-0.5">Escaneamento 3D</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna Texto Persuasivo -->
+                <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col items-start">
+                    <span class="text-brand-accent font-sans text-xs uppercase tracking-[0.25em] font-semibold">A Experiência Sfarah</span>
+                    <h2 class="font-serif font-light text-brand-dark text-4xl sm:text-5xl mt-3 leading-tight">
+                        Onde o aconchego humano encontra a precisão digital
+                    </h2>
+                    <p class="font-sans text-brand-dark/75 text-base md:text-lg leading-relaxed mt-6 font-light">
+                        Acreditamos que uma consulta odontológica pode e deve ser uma experiência relaxante. Desenvolvemos um ambiente boutique silencioso, sem ruídos clínicos agressivos, onde a aromaterapia e a nossa equipe acolhedora garantem seu absoluto conforto.
+                    </p>
+                    <p class="font-sans text-brand-dark/75 text-base md:text-lg leading-relaxed mt-4 font-light">
+                        Esqueça as moldagens tradicionais com massas desconfortáveis. Com o nosso scanner intraoral 3D de alta resolução, digitalizamos sua boca em minutos. Isso permite planejar seu tratamento com precisão micrométrica, garantindo peças protéticas mais duráveis, encaixes perfeitos e previsibilidade total antes mesmo do início.
+                    </p>
+
+                    <!-- Biografia Rápida do Dentista Chefe -->
+                    <div class="mt-12 p-6 md:p-8 bg-brand-canvasAlt/40 rounded-3xl border border-brand-accent/10 flex flex-col sm:flex-row items-center sm:items-start gap-6 w-full">
+                        <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-brand-accent flex-shrink-0">
+                            <img src="assets/dentist_portrait.png" alt="Dr. Alexandre Sfarah" class="w-full h-full object-cover">
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h4 class="font-serif text-2xl text-brand-dark font-medium leading-none">Dr. Alexandre Sfarah</h4>
+                            <p class="font-sans text-xs text-brand-accent uppercase tracking-wider font-semibold mt-1">Diretor Clínico • CRO-SP 123456</p>
+                            <p class="font-sans text-brand-dark/70 text-sm leading-relaxed mt-3 font-light">
+                                Mestre em Odontologia Estética pela USP, o Dr. Alexandre une o rigor científico à sensibilidade artística da reabilitação e harmonização oral para criar sorrisos naturais e atemporais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção de Depoimentos (Histórias de Transformação) -->
+        <section id="depoimentos" class="py-24 md:py-32 bg-brand-canvasAlt/30 border-y border-brand-accent/10">
+            <div class="max-w-7xl mx-auto px-6">
+                
+                <!-- Cabeçalho da Seção -->
+                <div class="text-center max-w-3xl mx-auto mb-16 md:mb-24">
+                    <span class="text-brand-accent font-sans text-xs uppercase tracking-[0.25em] font-semibold">Histórias de Transformação</span>
+                    <h2 class="font-serif font-light text-brand-dark text-4xl sm:text-5xl mt-3 leading-tight">
+                        O sorriso e a confiança recuperados por nossos pacientes
+                    </h2>
+                    <div class="w-16 h-[1.5px] bg-brand-accent mx-auto mt-6"></div>
+                </div>
+
+                <!-- Grid de Depoimentos -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Depoimento 1 -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 shadow-premium flex flex-col justify-between relative group hover:border-brand-accent/30 transition-all duration-300">
+                        <div>
+                            <!-- Aspas elegantes em bronze -->
+                            <span class="font-serif text-7xl text-brand-accent/20 absolute top-4 left-6 leading-none select-none">“</span>
+                            <p class="font-serif text-lg md:text-xl text-brand-dark/95 leading-relaxed italic relative z-10 pt-4 font-light">
+                                O Dr. Alexandre e sua equipe foram impecáveis. O atendimento boutique nos Jardins é diferenciado e o scanner 3D eliminou aquela massinha ruim. Minhas lentes de contato ficaram tão naturais que ninguém diz que fiz procedimento.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-brand-accent/10 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-accentLight text-brand-primary flex items-center justify-center font-bold text-sm">
+                                LA
+                            </div>
+                            <div>
+                                <h4 class="font-sans text-sm font-semibold text-brand-dark">Luiza Albuquerque</h4>
+                                <p class="font-sans text-xs text-brand-accent">Paciente de Estética Dental</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 2 -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 shadow-premium flex flex-col justify-between relative group hover:border-brand-accent/30 transition-all duration-300">
+                        <div>
+                            <span class="font-serif text-7xl text-brand-accent/20 absolute top-4 left-6 leading-none select-none">“</span>
+                            <p class="font-serif text-lg md:text-xl text-brand-dark/95 leading-relaxed italic relative z-10 pt-4 font-light">
+                                Usei os alinhadores invisíveis recomendados pela clínica e a experiência foi maravilhosa. Sem metal machucando e total discrição nas minhas reuniões de diretoria. O planejamento virtual acertou o prazo com precisão incrível.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-brand-accent/10 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-accentLight text-brand-primary flex items-center justify-center font-bold text-sm">
+                                GM
+                            </div>
+                            <div>
+                                <h4 class="font-sans text-sm font-semibold text-brand-dark">Gustavo Mendonça</h4>
+                                <p class="font-sans text-xs text-brand-accent">Paciente de Alinhadores Invisíveis</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Depoimento 3 -->
+                    <div class="bg-brand-cardBg border border-brand-accent/10 rounded-3xl p-8 shadow-premium flex flex-col justify-between relative group hover:border-brand-accent/30 transition-all duration-300">
+                        <div>
+                            <span class="font-serif text-7xl text-brand-accent/20 absolute top-4 left-6 leading-none select-none">“</span>
+                            <p class="font-serif text-lg md:text-xl text-brand-dark/95 leading-relaxed italic relative z-10 pt-4 font-light">
+                                Fiz harmonização e tratamento funcional de reabilitação. O carinho e atenção humana que recebi de todos, combinados com instalações que parecem um spa de luxo nos Jardins, me deram segurança. Recomendo de olhos fechados.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-6 border-t border-brand-accent/10 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-brand-accentLight text-brand-primary flex items-center justify-center font-bold text-sm">
+                                SC
+                            </div>
+                            <div>
+                                <h4 class="font-sans text-sm font-semibold text-brand-dark">Sofia Castro</h4>
+                                <p class="font-sans text-xs text-brand-accent font-medium">Paciente de Reabilitação Estética</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA Final Persuasiva -->
+        <section class="py-24 md:py-32 bg-brand-primary text-brand-canvas relative overflow-hidden">
+            <!-- Detalhe decorativo de fundo minimalista -->
+            <div class="absolute -right-24 -bottom-24 w-96 h-96 border border-brand-accent/25 rounded-full pointer-events-none"></div>
+            <div class="absolute -left-24 -top-24 w-96 h-96 border border-brand-accent/25 rounded-full pointer-events-none"></div>
+
+            <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+                <span class="text-brand-accent font-sans text-xs uppercase tracking-[0.25em] font-semibold">Agendamento Exclusivo</span>
+                <h2 class="font-serif font-light text-brand-canvas text-4xl sm:text-5xl md:text-6xl mt-4 leading-tight">
+                    Pronto para experimentar um novo padrão em saúde e estética oral?
+                </h2>
+                <p class="font-sans text-brand-canvasAlt/85 text-base md:text-lg leading-relaxed mt-6 max-w-2xl mx-auto font-light">
+                    Agende sua consulta boutique na Sfarah. Oferecemos um horário estendido, atendimento individualizado e total discrição nos Jardins.
+                </p>
+                <div class="mt-10">
+                    <a href="https://wa.me/5511999995678" target="_blank" class="bg-brand-accent text-brand-primary hover:bg-brand-canvasAlt hover:text-brand-primary py-4 px-10 rounded-full font-semibold uppercase tracking-wider text-sm transition-all duration-300 inline-block hover:-translate-y-0.5 shadow-lg shadow-brand-dark/40">
+                        Agendar Avaliação pelo WhatsApp
+                    </a>
+                </div>
+                <p class="font-sans text-brand-canvasAlt/60 text-xs mt-4 tracking-wider uppercase font-light">
+                    Retorno rápido em horário comercial • Vagas limitadas por dia
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé (Footer) -->
+    <footer id="contato" class="bg-brand-dark text-brand-canvas/90 pt-20 pb-10 border-t border-brand-accent/20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-16 pb-16 border-b border-brand-accent/10">
+            
+            <!-- Coluna 1: Logo & Sobre -->
+            <div class="lg:col-span-4 flex flex-col items-start">
+                <a href="#" class="flex flex-col items-start leading-none group" id="footer-logo">
+                    <span class="font-serif italic text-2xl tracking-wide text-brand-accent group-hover:text-brand-canvas transition-colors duration-300">Sfarah</span>
+                    <span class="font-sans text-[9px] tracking-[0.25em] text-brand-canvas/60 uppercase font-semibold mt-0.5">Odontologia</span>
+                </a>
+                <p class="font-sans text-brand-canvasAlt/70 text-sm leading-relaxed mt-6 font-light">
+                    Unimos precisão milimétrica e sensibilidade artística para desenhar sorrisos elegantes e reabilitar a saúde com o máximo conforto digital.
+                </p>
+                <!-- Redes sociais discretas -->
+                <div class="flex items-center gap-4 mt-6">
+                    <a href="#" class="w-8 h-8 rounded-full border border-brand-canvas/20 flex items-center justify-center text-brand-canvas/60 hover:text-brand-accent hover:border-brand-accent transition-all duration-300" aria-label="Instagram">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full border border-brand-canvas/20 flex items-center justify-center text-brand-canvas/60 hover:text-brand-accent hover:border-brand-accent transition-all duration-300" aria-label="Facebook">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="#" class="w-8 h-8 rounded-full border border-brand-canvas/20 flex items-center justify-center text-brand-canvas/60 hover:text-brand-accent hover:border-brand-accent transition-all duration-300" aria-label="LinkedIn">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.23 0H1.77C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0zM7.12 20.45H3.56V9h3.56v11.45zM5.34 7.43c-1.14 0-2.06-.92-2.06-2.06 0-1.14.92-2.06 2.06-2.06 1.14 0 2.06.92 2.06 2.06 0 1.14-.92 2.06-2.06 2.06zm15.11 13.02h-3.56v-5.6c0-1.34-.03-3.05-1.86-3.05-1.86 0-2.14 1.45-2.14 2.95v5.7H9.33V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Localização e Horário -->
+            <div class="lg:col-span-3">
+                <h4 class="font-sans text-xs uppercase tracking-[0.2em] text-brand-accent font-semibold mb-6">Localização</h4>
+                <p class="font-sans text-brand-canvasAlt/80 text-sm leading-relaxed font-light">
+                    Alameda Lorena, 1500 • Cj 120<br>
+                    Jardins • São Paulo - SP<br>
+                    CEP 01424-002
+                </p>
+                <h4 class="font-sans text-xs uppercase tracking-[0.2em] text-brand-accent font-semibold mt-8 mb-4">Funcionamento</h4>
+                <p class="font-sans text-brand-canvasAlt/80 text-sm leading-relaxed font-light">
+                    Segunda a Sexta: 08:00 às 20:00<br>
+                    Sábado: Atendimento exclusivo com agendamento prévio.
+                </p>
+            </div>
+
+            <!-- Coluna 3: Contatos Úteis -->
+            <div class="lg:col-span-3">
+                <h4 class="font-sans text-xs uppercase tracking-[0.2em] text-brand-accent font-semibold mb-6">Contato</h4>
+                <ul class="space-y-4 font-sans text-brand-canvasAlt/80 text-sm font-light">
+                    <li>
+                        <span class="block text-brand-canvas/50 text-[10px] uppercase tracking-wider font-semibold">Telefone Clínico</span>
+                        <a href="tel:+551130851234" class="hover:text-brand-accent transition-colors duration-200">(11) 3085-1234</a>
+                    </li>
+                    <li>
+                        <span class="block text-brand-canvas/50 text-[10px] uppercase tracking-wider font-semibold">WhatsApp Exclusivo</span>
+                        <a href="https://wa.me/5511999995678" target="_blank" class="hover:text-brand-accent transition-colors duration-200">(11) 99999-5678</a>
+                    </li>
+                    <li>
+                        <span class="block text-brand-canvas/50 text-[10px] uppercase tracking-wider font-semibold">E-mail</span>
+                        <a href="mailto:contato@sfarah.com.br" class="hover:text-brand-accent transition-colors duration-200">contato@sfarah.com.br</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Coluna 4: Responsabilidade Técnica -->
+            <div class="lg:col-span-2">
+                <h4 class="font-sans text-xs uppercase tracking-[0.2em] text-brand-accent font-semibold mb-6">Ética e CRO</h4>
+                <p class="font-sans text-[11px] text-brand-canvasAlt/60 leading-relaxed font-light">
+                    Responsável Técnico:<br>
+                    <strong class="text-brand-canvas font-medium">Dr. Alexandre Sfarah</strong><br>
+                    CRO-SP: 123456
+                </p>
+                <p class="font-sans text-[11px] text-brand-canvasAlt/60 leading-relaxed font-light mt-4">
+                    Clínica registrada sob o CRO-SP CL-987654.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Linha de Direitos Autorais -->
+        <div class="max-w-7xl mx-auto px-6 pt-10 flex flex-col md:flex-row items-center justify-between text-xs text-brand-canvasAlt/50 font-light gap-4">
+            <p>&copy; 2026 Sfarah Odontologia. Todos os direitos reservados.</p>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-brand-accent transition-colors duration-200">Políticas de Privacidade</a>
+                <a href="#" class="hover:text-brand-accent transition-colors duration-200">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para Toggle do Menu Mobile e pequenos efeitos -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const bar1 = document.getElementById('bar1');
+        const bar2 = document.getElementById('bar2');
+        const bar3 = document.getElementById('bar3');
+
+        // Toggle do Menu
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Animação do botão hambúrguer para X
+            bar1.classList.toggle('rotate-45');
+            bar1.classList.toggle('translate-y-[6px]');
+            bar2.classList.toggle('opacity-0');
+            bar3.classList.toggle('-rotate-45');
+            bar3.classList.toggle('-translate-y-[6px]');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                bar1.classList.remove('rotate-45', 'translate-y-[6px]');
+                bar2.classList.remove('opacity-0');
+                bar3.classList.remove('-rotate-45', '-translate-y-[6px]');
+            });
+        });
+    </script>
+</body>
+</html>
